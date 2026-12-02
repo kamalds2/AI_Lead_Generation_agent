@@ -1,0 +1,8 @@
+lead_id,campaign_id,name,phone_number,city,company_name,notes,call_status,retry_count
+lead_vip_001,camp_solar_001,Kamal,+919951491096,Hyderabad,Business Enterprise,"Evaluating enterprise rooftop solar & commercial battery storage",pending,0
+lead_vip_002,camp_saas_002,Kamal,+919951491096,Hyderabad,AI Automation Agency,"Founder & Lead Architect, evaluating autonomous voice calling systems",pending,0
+lead_101,camp_solar_001,Vikram Sharma,+919876543210,Hyderabad,Self,"Owns independent 3-story house, high summer AC bill",pending,0
+lead_102,camp_solar_001,Ananya Rao,+919876543211,Bengaluru,Self,"Lives in 2BHK high-rise apartment",pending,0
+lead_103,camp_solar_001,Rajesh Patel,+919876543212,Ahmedabad,Patel Exports,"Interested in rooftop solar for duplex bungalow",pending,0
+lead_201,camp_saas_002,Priya Nair,+919876543213,Mumbai,FinTech Solutions,"VP of Operations, currently evaluating support automation",pending,0
+lead_202,camp_saas_002,Karan Mehta,+919876543214,Delhi,GrowthPulse,"Co-founder of 5-person agency, handles 150 tickets/month",pending,0

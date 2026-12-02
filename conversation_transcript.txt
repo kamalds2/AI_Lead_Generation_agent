@@ -1,0 +1,55 @@
+================================================================================
+CONVERSATION TRANSCRIPT & NOTES
+================================================================================
+
+--- DIALOGUE TRANSCRIPT ---
+
+Caller: Do you have a few seconds to speak with me?
+
+Caller: So, we are calling from Push and Career Service. Could we have some time to talk with you?
+
+Caller: We provide IT services like websites and CRM-based modules. Are you interested, as your organization has none of this CRM or website yet? We provide this stuff so that your marketing and growth will increase, and productivity will increase as your company gains more profit with this type of thing. Could you give me a meeting or a chat within the coming week or coming Monday? We could have a good conversation about it.
+
+Caller: So we provide IT services and CRM services.
+
+Prospect: Yeah, of course, but before that I need to know about your company details and what the purpose is—about the internship or what else? Can you please explain it?
+
+Caller: As you asked about our services, we provide websites and CMS-based platforms for your organization, such that your organization's productivity will be increased and the marketing sales will be noted in such a way that you could track them in the dashboard and view them wherever you want. If you are interested in moving forward with these things, we could have a good meeting when you are free.
+
+Prospect: Actually, I am interested in that because we need a website to increase our productivity. So let me discuss with my team/side, and can I get back to you? Or else can you hold with me on this meeting?
+
+Caller: Yeah, yeah, we can hold, but we have available slots for the coming week on Monday at 10:00 AM, 11:00 AM, and 12:00 AM (12:00 PM). Can I know your availability on these days, or else any other day you can specify?
+
+Prospect: But can you please let me know if there are any limited slots?
+
+Prospect: Regarding your website, I can search on my own and then discuss with my colleagues or my manager, and can I get back to you?
+
+Prospect: Sure, can you please ping me on Teams and I will check from my side and let you know.
+
+Caller: Sure, sure. I just sent you the message; could you please check it out and give me a reply so that I can fix a date based on your availability?
+
+Prospect: Actually, right now I'm busy. I will check after a few minutes and get back to you. I will ping you on Teams, no worries.
+
+Caller: Yeah, sure. I will ping you at the scheduled time. Since we have not suggested Teams, could you please ping me on WhatsApp? We will forward the required documents or sites to you there so you can reply faster, and we will get back to you based on your availability and share some of the available slots.
+
+Caller: Yeah, thanks, thanks for the session.
+
+================================================================================
+KEY QUESTIONS RAISED
+================================================================================
+1. Do you have a few seconds / some time to speak?
+2. Are you interested in IT services (websites, CRM/CMS modules) to boost marketing, growth, and productivity?
+3. Can we schedule a meeting or chat next week (Monday)?
+4. Can you explain your company details and the purpose (e.g., regarding an internship or other services)?
+5. Can I discuss this with my colleagues/manager and get back to you, or can you hold the meeting?
+6. What is your availability on Monday (10:00 AM, 11:00 AM, 12:00 PM) or another preferred day?
+7. Are there limited slots available?
+8. Can you ping me on Teams / WhatsApp to share the required documents and confirm the schedule?
+
+================================================================================
+SUMMARY & NEXT STEPS
+================================================================================
+- Services Pitched: Websites, CRM-based modules, and CMS platforms with marketing/sales dashboards.
+- Prospect Status: Interested in a website to improve productivity; needs to review the website and consult with colleagues/manager first.
+- Proposed Meeting Slots: Coming Monday at 10:00 AM, 11:00 AM, or 12:00 PM.
+- Follow-up Channel: Prospect requested Teams; Caller requested WhatsApp to share documents and website links for faster communication.

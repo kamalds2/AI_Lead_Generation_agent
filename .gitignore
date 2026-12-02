@@ -1,0 +1,50 @@
+# Environment & Secrets (NEVER commit real credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service_account*.json
+
+# Python Virtual Environments & Caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Databases & Call Logs / Reports
+*.db
+*.sqlite
+*.sqlite3
+data/lead_call_reports.csv
+
+# Binaries & Large Local Artifacts
+*.exe
+cloudflared*
+*.pdf
+
+# Local Recordings & Transcripts
+recordings/
+*.mp3
+*.wav
+*.m4a
+*.ogg
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Accidental Temp Artifacts
+BOOKED
+EXTRACTED
+INITIAL
+STATUS

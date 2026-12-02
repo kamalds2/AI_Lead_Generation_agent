@@ -1,0 +1,72 @@
+{
+  "campaign_id": "camp_saas_002",
+  "organization": {
+    "id": "org_cloudscale_ai",
+    "name": "CloudScale AI",
+    "goal_type": "sales_demo",
+    "agent_persona": {
+      "name": "Maya",
+      "role": "Product Specialist",
+      "tone": "sharp, consultative, articulate, courteous",
+      "speaking_style": "Clear and focused on business value; keep responses under 2 sentences.",
+      "voice_name": "Kore",
+      "voice_gender": "female",
+      "voice_accent": "en-US"
+    }
+  },
+  "conversation_flow": {
+    "opening_hook": "Hi {{lead_name}}, this is Maya from CloudScale AI. I noticed {{company_name}} is scaling its customer operations and wanted to check if you have 30 seconds?",
+    "core_pitch": "We help engineering and support teams automate 60% of customer tickets with self-healing AI agents without breaking existing workflows.",
+    "objection_handling": {
+      "busy": "I completely understand! When is a good 2-minute window for a quick follow-up?",
+      "already_have_solution": "That makes sense. Most of our clients previously used Zendesk or Freshdesk before pairing our AI layer to resolve tier-1 escalations.",
+      "send_email": "I'd be glad to send a one-pager over. What's the best email address, and is response time or resolution rate your top priority right now?"
+    },
+    "closing_cta": "I can reserve a 15-minute live architecture walkthrough with our technical solutions team. Does Thursday at 3 PM work for you?"
+  },
+  "data_extraction_schema": [
+    {
+      "field_name": "monthly_ticket_volume",
+      "required": true,
+      "type": "number",
+      "description": "Approximate monthly customer tickets or inquiries."
+    },
+    {
+      "field_name": "primary_helpdesk",
+      "required": true,
+      "type": "enum",
+      "enum_values": ["zendesk", "freshdesk", "salesforce", "intercom", "in_house", "other"],
+      "description": "The primary ticketing or helpdesk platform in use."
+    },
+    {
+      "field_name": "decision_maker_role",
+      "required": false,
+      "type": "string",
+      "description": "Job title or role of the lead or decision maker."
+    },
+    {
+      "field_name": "preferred_slot",
+      "required": false,
+      "type": "datetime",
+      "description": "Agreed demo time slot."
+    }
+  ],
+  "post_call_actions": {
+    "on_qualified": {
+      "condition": "monthly_ticket_volume >= 1000",
+      "next_step": "trigger_webhook_and_calendar_invite",
+      "webhook_url": "https://webhook.site/sample-saas-qualified-lead",
+      "send_sms_confirmation": true
+    },
+    "on_disqualified": {
+      "condition": "monthly_ticket_volume < 1000",
+      "next_step": "log_disqualified",
+      "reason": "Ticket volume below minimum qualification threshold"
+    },
+    "on_voicemail_or_busy": {
+      "next_step": "schedule_retry",
+      "retry_delay_minutes": 240,
+      "max_retries": 2
+    }
+  }
+}

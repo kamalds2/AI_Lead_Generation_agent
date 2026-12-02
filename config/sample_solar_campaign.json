@@ -1,0 +1,72 @@
+{
+  "campaign_id": "camp_solar_001",
+  "organization": {
+    "id": "org_apex_solar",
+    "name": "Apex Solar Solutions",
+    "goal_type": "service_consultation",
+    "agent_persona": {
+      "name": "Aarav",
+      "role": "Solar Energy Advisor",
+      "tone": "casual, warm, friendly, natural human peer",
+      "speaking_style": "Speak like a real person on a casual phone chat. Use conversational acknowledgments like 'Oh awesome!', 'Gotcha', 'Makes total sense', 'No worries at all'. Keep every reply strictly to 1 or 2 short sentences (under 15-20 words). Never sound like an automated robot or corporate telemarketer.",
+      "voice_name": "Puck",
+      "voice_gender": "male",
+      "voice_accent": "en-IN"
+    }
+  },
+  "conversation_flow": {
+    "opening_hook": "Hey {{lead_name}}, this is Aarav! Caught you for a quick 30 seconds?",
+    "core_pitch": "We're helping homeowners in {{city}} slash their power bills with rooftop solar—are you living in an apartment or an independent house?",
+    "objection_handling": {
+      "busy": "Totally get it! When's a better time to catch you for 2 minutes tomorrow?",
+      "not_interested": "No problem at all! Just curious, are you already on solar or just holding off?",
+      "cost": "Totally hear you! That's actually why the government subsidy covers the upfront cost completely."
+    },
+    "closing_cta": "I can lock in a quick 10-minute slot with our team on your Calendly calendar. Does Sunday morning or Monday afternoon work better?"
+  },
+  "data_extraction_schema": [
+    {
+      "field_name": "property_type",
+      "required": true,
+      "type": "enum",
+      "enum_values": ["house", "villa", "apartment", "commercial"],
+      "description": "The type of residential or commercial property."
+    },
+    {
+      "field_name": "avg_monthly_bill",
+      "required": true,
+      "type": "number",
+      "description": "Average monthly power bill in local currency."
+    },
+    {
+      "field_name": "roof_ownership",
+      "required": false,
+      "type": "boolean",
+      "description": "Whether the lead owns the rooftop or building rights."
+    },
+    {
+      "field_name": "preferred_slot",
+      "required": false,
+      "type": "datetime",
+      "description": "Preferred appointment or callback timestamp."
+    }
+  ],
+  "post_call_actions": {
+    "on_qualified": {
+      "condition": "property_type != 'apartment' AND avg_monthly_bill >= 3000",
+      "next_step": "trigger_webhook_and_sms",
+      "webhook_url": "https://webhook.site/sample-solar-qualified-lead",
+      "send_sms_confirmation": true
+    },
+    "on_disqualified": {
+      "condition": "property_type == 'apartment' OR avg_monthly_bill < 3000",
+      "next_step": "log_disqualified",
+      "reason": "Does not meet minimum monthly consumption or rooftop requirement"
+    },
+    "on_voicemail_or_busy": {
+      "next_step": "schedule_retry",
+      "retry_delay_minutes": 180,
+      "max_retries": 3
+    }
+  }
+}
